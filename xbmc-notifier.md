@@ -1,0 +1,2 @@
+xbmc-notifier is a service for xbmc which displays the number of unread mail on the Home screen to xbmc.
+It also displays a notification when new mail arrives. It can be configured three different servers. For now only POP3/POP3S protocol is supported.
