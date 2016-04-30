@@ -62,8 +62,7 @@ gMusic | Window.IsVisible(614)]]</visible>
           <height>90</height>
           <texture flipy="true" flipx="true" border="0,0,100,0">common/TimePanel.png</texture>
         </control>
- 
- 	<control type="label">
+  	<control type="label">
             <posx>-250</posx>
      	    <posy>8</posy>
      	    <width>480</width>
