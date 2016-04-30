@@ -77,4 +77,4 @@ Below example for Home.xml to Amber Skin :
   	    <animation effect="slide" start="0,0" end="-75,0" condition="![StringCompare(Weather.Plugin,weather.ozweather) | StringCompare(Weather.Plugin,weather.worldweat
  heronline) | StringCompare(Weather.Plugin,weather.wunderground) | StringCompare(Weather.Plugin,weather.yahoo)]">Conditional</animation>
   	</control>
-      </control>
+      </control>`
