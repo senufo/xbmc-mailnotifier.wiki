@@ -44,10 +44,14 @@ options)
 Below example for Home.xml to Amber Skin :
 
 `<control type="group">
+
   	<visible>![Skin.HasSetting(nohometime) | Skin.HasSetting(highertime) + [Window.IsVisible(104) | Window.IsVisible(107) | Library.IsScanningVideo | Library.IsScannin
  gMusic | Window.IsVisible(614)]]</visible>
+
          <top>0</top>
+
          <left>960</left>
+
          <control type="image">
            <left>-410</left>
            <top>0</top>
