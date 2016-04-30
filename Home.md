@@ -44,6 +44,7 @@ options)
 Below example for Home.xml to Amber Skin :
 
 `
+
     <control type="group">
 
   	<visible>![Skin.HasSetting(nohometime) | Skin.HasSetting(highertime) + [Window.IsVisible(104) | window.IsVisible(107) | Library.IsScanningVideo | Library.IsScannin gMusic | Window.IsVisible(614)]]</visible>
@@ -104,10 +105,10 @@ Below example for Home.xml to Amber Skin :
 
             <animation effect="fade" start="100" end="90" time="0" condition="!Control.Hasfocus(9000)">conditional</animation>
 
-  	    <animation effect="slide" start="0,0" end="-75,0" condition="![StringCompare(Weather.Plugin,weather.ozweather) | StringCompare(Weather.Plugin,weather.worldweat
- heronline) | StringCompare(Weather.Plugin,weather.wunderground) | StringCompare(Weather.Plugin,weather.yahoo)]">Conditional</animation>
+  	    <animation effect="slide" start="0,0" end="-75,0" condition="![StringCompare(Weather.Plugin,weather.ozweather) | StringCompare(Weather.Plugin,weather.worldweatheronline) | StringCompare(Weather.Plugin,weather.wunderground) | StringCompare(Weather.Plugin,weather.yahoo)]">Conditional</animation>
 
   	</control>
 
       </control>
+
 `
