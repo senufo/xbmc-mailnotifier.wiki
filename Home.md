@@ -43,23 +43,19 @@ options)
 
 Below example for Home.xml to Amber Skin :
 
-`<control type="group">
-
-  	<visible>![Skin.HasSetting(nohometime) | Skin.HasSetting(highertime) + [Window.IsVisible(104) | Window.IsVisible(107) | Library.IsScanningVideo | Library.IsScannin
- gMusic | Window.IsVisible(614)]]</visible>
-
-         <top>0</top>
-
-         <left>960</left>
-
-         <control type="image">
+`
+    <control type="group">
+  	<visible>![Skin.HasSetting(nohometime) | Skin.HasSetting(highertime) + [Window.IsVisible(104) | window.IsVisible(107) | Library.IsScanningVideo | Library.IsScannin gMusic | Window.IsVisible(614)]]</visible>
+        <top>0</top>
+        <left>960</left>
+        <control type="image">
            <left>-410</left>
            <top>0</top>
            <width>410</width>
            <height>90</height>
            <texture flipy="true" border="100,0,0,0">common/TimePanel.png</texture>
-         </control>
-         <control type="image">
+        </control>
+        <control type="image">
            <left>0</left>
            <top>0</top>
            <width>410</width>
@@ -77,8 +73,9 @@ Below example for Home.xml to Amber Skin :
              <textcolor>FFFFFAF0</textcolor>
              <label>$INFO[Window.property(notifier.name1)] : $INFO[Window.property(notifier.msg1)] - $INFO[Window.property(notifier.name2)] : $INFO[Window.property(notifier.msg2)] - $INFO[Window.property(notifier.name3)] : $INFO[Window.property(notifier.msg3)]</label>
   	    <scroll>true</scroll>
-             <animation effect="fade" start="100" end="90" time="0" condition="!Control.Hasfocus(9000)">conditional</animation>
+            <animation effect="fade" start="100" end="90" time="0" condition="!Control.Hasfocus(9000)">conditional</animation>
   	    <animation effect="slide" start="0,0" end="-75,0" condition="![StringCompare(Weather.Plugin,weather.ozweather) | StringCompare(Weather.Plugin,weather.worldweat
  heronline) | StringCompare(Weather.Plugin,weather.wunderground) | StringCompare(Weather.Plugin,weather.yahoo)]">Conditional</animation>
   	</control>
-      </control>`
+      </control>
+`
